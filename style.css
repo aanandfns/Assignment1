@@ -1,0 +1,540 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #1a1a1a;
+    color: #d0d3d9;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    color: #ffffff;
+    line-height: 1.25;
+}
+
+strong {
+    color: #ffffff;
+}
+
+a:focus-visible,
+.btn:focus-visible {
+    outline: 2px solid #ffa116;
+    outline-offset: 2px;
+}
+
+/* ---------- Top bar (header) ---------- */
+
+header {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    background: #282828;
+    padding: 14px 24px 8px;
+    padding-left: max(24px, calc((100% - 1160px) / 2 + 24px));
+    padding-right: max(24px, calc((100% - 1160px) / 2 + 24px));
+}
+
+header h1 {
+    font-size: 20px;
+}
+
+header h1::before {
+    content: "</> ";
+    color: #ffa116;
+}
+
+header p {
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+/* ---------- Tabs (navigation) ---------- */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    background: #282828;
+    padding: 6px 24px 12px;
+    padding-left: max(24px, calc((100% - 1160px) / 2 + 24px));
+    padding-right: max(24px, calc((100% - 1160px) / 2 + 24px));
+    border-bottom: 1px solid #3e3e3e;
+}
+
+nav a {
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 7px 16px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    background: #333333;
+    color: #ffffff;
+}
+
+nav a.active {
+    background: #3e3e3e;
+    color: #ffa116;
+}
+
+/* ---------- Layout ---------- */
+
+.container {
+    max-width: 1160px;
+    margin: 24px auto;
+    padding: 0 24px;
+}
+
+/* ---------- Home page: two panels ---------- */
+
+.hero {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.profile {
+    width: 290px;
+    flex-shrink: 0;
+    text-align: center;
+    background: #282828;
+    border: 1px solid #3e3e3e;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+div.avatar {
+    display: block;
+    width: 100%;
+    margin: 0 auto 18px;
+}
+
+img.avatar {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #3e3e3e;
+}
+
+.profile h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    display: inline-block;
+    background: #333333;
+    color: #ffa116;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 999px;
+    padding: 3px 14px;
+    margin: 3px 2px;
+}
+
+.intro {
+    flex: 1;
+    background: #282828;
+    border: 1px solid #3e3e3e;
+    border-radius: 10px;
+    padding: 32px;
+}
+
+.intro h2 {
+    font-size: 26px;
+    margin-bottom: 16px;
+}
+
+.intro h2::before {
+    content: "// ";
+    color: #ffa116;
+}
+
+.intro p {
+    margin-bottom: 15px;
+}
+
+/* ---------- Cards (resume and bio-data) ---------- */
+
+.card {
+    background: #282828;
+    padding: 24px 26px;
+    margin-bottom: 16px;
+    border-radius: 10px;
+    border: 1px solid #3e3e3e;
+}
+
+.card h1 {
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+.card h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.card h2::before {
+    content: "";
+    width: 4px;
+    height: 18px;
+    background: #ffa116;
+    border-radius: 2px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+li::marker {
+    color: #ffa116;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+    display: inline-block;
+    background: #2cbb5d;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    margin: 10px 8px 5px 0;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #25a04f;
+}
+
+.btn.secondary {
+    background: #3e3e3e;
+    color: #eff1f6;
+}
+
+.btn.secondary:hover {
+    background: #4d4d4d;
+}
+
+/* ---------- Resume: contact chips ---------- */
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0 4px;
+    font-size: 14px;
+}
+
+.contact-info span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #333333;
+    border: 1px solid #3e3e3e;
+    border-radius: 999px;
+    padding: 6px 14px;
+}
+
+.contact-info p {
+    display: inline;
+    margin: 0;
+}
+
+.contact-info i {
+    font-size: 14px;
+    color: #ffa116;
+}
+
+.contact-info a {
+    color: #d0d3d9;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    color: #ffa116;
+}
+
+/* ---------- Resume: skills as rows ---------- */
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+}
+
+.skills-list li {
+    margin: 0;
+    padding: 11px 0;
+    border-bottom: 1px solid #3e3e3e;
+}
+
+.skills-list li:last-child {
+    border-bottom: none;
+}
+
+.skills-list strong {
+    color: #ffa116;
+}
+
+/* ---------- Resume: education, experience and projects ---------- */
+
+.education-item,
+.project-item {
+    background: #202020;
+    border: 1px solid #3e3e3e;
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 14px;
+}
+
+.education-item:last-child,
+.project-item:last-child {
+    margin-bottom: 0;
+}
+
+.edu-header,
+.edu-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.edu-header h3,
+.project-header h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.edu-header span,
+.project-header span {
+    white-space: nowrap;
+    font-size: 13px;
+    color: #9ca3af;
+    background: #333333;
+    border-radius: 999px;
+    padding: 2px 12px;
+}
+
+.edu-details p {
+    margin: 8px 0 0;
+    font-size: 14px;
+}
+
+.edu-details p:last-child {
+    text-align: right;
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 6px;
+}
+
+.project-header a {
+    white-space: nowrap;
+    font-size: 13px;
+    color: #ffa116;
+    text-decoration: none;
+}
+
+.project-header a:hover {
+    text-decoration: underline;
+}
+
+.project-item > p {
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+/* ---------- Bio-data: key and value rows ---------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 6px 0 22px;
+}
+
+th,
+td {
+    border: none;
+    border-bottom: 1px solid #3e3e3e;
+    padding: 12px 8px;
+    text-align: left;
+}
+
+th {
+    width: 34%;
+    color: #9ca3af;
+    font-weight: normal;
+}
+
+td {
+    color: #ffffff;
+}
+
+tr:last-child th,
+tr:last-child td {
+    border-bottom: none;
+}
+
+.biodata h2:not(:first-child) {
+    margin-top: 24px;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+    color: #6b7280;
+    text-align: center;
+    font-size: 14px;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid #3e3e3e;
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 760px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .profile {
+        width: 100%;
+    }
+
+    div.avatar {
+        max-width: 240px;
+    }
+
+    .intro {
+        padding: 24px;
+    }
+
+    nav a {
+        padding: 7px 12px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 8px 4px;
+    }
+
+    .card {
+        padding: 20px 16px;
+    }
+
+    .card h1 {
+        font-size: 25px;
+    }
+
+    .edu-header,
+    .edu-details,
+    .project-header {
+        flex-wrap: wrap;
+    }
+
+    .edu-details p:last-child {
+        text-align: left;
+    }
+}
+
+/* ---------- Print (white page, black text) ---------- */
+
+@media print {
+
+    nav,
+    footer,
+    .btn {
+        display: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    header {
+        background: none;
+        border-bottom: 2px solid black;
+        padding: 10px;
+    }
+
+    h1,
+    h2,
+    h3,
+    strong,
+    header p,
+    td {
+        color: black;
+    }
+
+    .container {
+        margin: 0;
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    .card,
+    .profile,
+    .intro,
+    .education-item,
+    .project-item {
+        background: white;
+        border: 1px solid #999;
+        break-inside: avoid;
+    }
+
+    .contact-info span,
+    .tagline,
+    .edu-header span,
+    .project-header span {
+        background: none;
+        border: none;
+        color: black;
+    }
+
+    .contact-info a,
+    .contact-info i,
+    .project-header a,
+    .skills-list strong,
+    th {
+        color: black;
+    }
+
+    th,
+    td {
+        border-bottom: 1px solid #999;
+    }
+}
